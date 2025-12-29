@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Botox Day - Rejuvesnecimento Facial</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-bg': '#FAFAFA',
+                        'brand-gold': '#B8860B', /* Adjusted to Darker Ochre/Gold per request */
+                        'brand-dark': '#333333',
+                        'brand-gray': '#F5F5F5',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['Lato', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FAFAFA;
+            color: #333333;
+            overflow-x: hidden;
+        }
+
+        .gold-gradient-text {
+            background: linear-gradient(45deg, #B8860B, #D4AF37, #B8860B);
+            /* Darker gradient */
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% 200%;
+            animation: shine 3s infinite;
+        }
+
+        @keyframes shine {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        .btn-gold {
+            background: linear-gradient(90deg, #B8860B, #aa7e0a);
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px -10px rgba(184, 134, 11, 0.5);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(184, 134, 11, 0.2);
+            /* Gold border */
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.05);
+        }
+
+        .floating-whatsapp {
+            animation: float 3s ease-in-out infinite;
+            filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.15));
+            /* Enhanced shadow */
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+
+            100% {
+                transform: translateY(0px);
+            }
+        }
+    </style>
+</head>
+
+<body class="font-sans antialiased selection:bg-brand-gold selection:text-white">
+
+    <!-- Header -->
+    <header
+        class="w-full py-4 text-center fixed top-0 w-full z-50 bg-[#FAFAFA]/95 backdrop-blur-md border-b border-gray-100/50">
+        <h1 class="font-serif text-xl tracking-widest text-brand-dark uppercase dynamic-clinic-name">CLÍNICA ESTÉTICA
+        </h1>
+    </header>
+
+    <!-- Hero Section -->
+    <section
+        class="qt-section pt-28 pb-10 px-6 min-h-[90vh] flex flex-col items-center justify-center text-center relative overflow-hidden">
+        <div class="absolute inset-0 z-0 opacity-5 pointer-events-none">
+            <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=2070&auto=format&fit=crop"
+                class="w-full h-full object-cover" alt="Background Texture">
+        </div>
+
+        <div class="z-10 max-w-2xl mx-auto space-y-5">
+            <span
+                class="inline-block py-1 px-4 border border-brand-gold text-brand-gold text-xs tracking-[0.2em] rounded-full uppercase mb-2">Exclusividade</span>
+
+            <h2 class="font-serif text-4xl md:text-6xl text-brand-dark leading-tight">
+                Rejuvenesça com <br> <span class="gold-gradient-text italic font-medium">naturalidade</span>
+            </h2>
+
+            <p class="text-base md:text-lg text-gray-600 font-light mt-2 max-w-lg mx-auto">
+                Botox Day: Um evento exclusivo preparado especialmente para você.
+            </p>
+
+            <div class="py-2">
+                <div
+                    class="inline-flex items-center gap-2 bg-white px-5 py-2 rounded-full shadow-sm border border-gray-100">
+                    <i class="far fa-calendar text-brand-gold"></i>
+                    <span class="text-brand-dark font-medium dynamic-date">[DATA]</span>
+                </div>
+            </div>
+
+            <a href="#offer"
+                class="btn-gold inline-block px-10 py-4 rounded-full text-sm font-bold tracking-widest uppercase mt-6 hover:shadow-lg">
+                Garantir minha vaga
+            </a>
+
+            <p class="text-[10px] text-gray-400 mt-3 tracking-wide uppercase">Vagas estritamente limitadas</p>
+        </div>
+    </section>
+
+    <!-- Benefits Section (Reduced Padding) -->
+    <section class="py-12 bg-white">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8 md:gap-12 text-center">
+                <!-- Benefit 1 -->
+                <div class="group p-6 rounded-2xl hover:bg-gray-50 transition-colors duration-500">
+                    <div
+                        class="w-14 h-14 mx-auto mb-4 flex items-center justify-center rounded-full bg-brand-bg border border-brand-gold/30">
+                        <i class="fas fa-feather-alt text-xl text-brand-gold"></i>
+                    </div>
+                    <h3 class="font-serif text-lg mb-2 text-brand-dark">Suaviza Rugas</h3>
+                    <p class="text-sm text-gray-500 font-light leading-relaxed">Reduz linhas de expressão mantendo suas
+                        características únicas.</p>
+                </div>
+
+                <!-- Benefit 2 -->
+                <div class="group p-6 rounded-2xl hover:bg-gray-50 transition-colors duration-500">
+                    <div
+                        class="w-14 h-14 mx-auto mb-4 flex items-center justify-center rounded-full bg-brand-bg border border-brand-gold/30">
+                        <i class="fas fa-shield-alt text-xl text-brand-gold"></i>
+                    </div>
+                    <h3 class="font-serif text-lg mb-2 text-brand-dark">Pre-juvenation</h3>
+                    <p class="text-sm text-gray-500 font-light leading-relaxed">A prevenção é o segredo. Evite que as
+                        marcas se tornem profundas.</p>
+                </div>
+
+                <!-- Benefit 3 -->
+                <div class="group p-6 rounded-2xl hover:bg-gray-50 transition-colors duration-500">
+                    <div
+                        class="w-14 h-14 mx-auto mb-4 flex items-center justify-center rounded-full bg-brand-bg border border-brand-gold/30">
+                        <i class="fas fa-gem text-xl text-brand-gold"></i>
+                    </div>
+                    <h3 class="font-serif text-lg mb-2 text-brand-dark">Resultado Natural</h3>
+                    <p class="text-sm text-gray-500 font-light leading-relaxed">Técnicas avançadas que valorizam sua
+                        beleza com elegância.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Break (New Image: Clean Beauty/Nude Harmony - FIXED) -->
+    <section class="h-80 w-full relative group overflow-hidden">
+        <!-- Changed image to a reliable Clean Beauty source -->
+        <img src="https://i.ibb.co/4nRrH7v8/gemini-3-pro-image-preview-2k-nano-banana-pro-a-Hyper-realistic-beau.png"
+            alt="Clean Beauty Skincare Glow"
+            class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 object-center">
+        <div class="absolute inset-0 bg-gradient-to-t from-[#FAFAFA] to-transparent opacity-40"></div>
+    </section>
+
+    <!-- Offer Section -->
+    <section id="offer" class="py-16 px-6 bg-[#FAFAFA]">
+        <div class="max-w-xl mx-auto">
+            <div class="glass-card rounded-3xl p-8 md:p-12 text-center relative overflow-hidden">
+                <!-- Decorative Circle -->
+                <div class="absolute -top-10 -right-10 w-32 h-32 bg-brand-gold/5 rounded-full blur-2xl"></div>
+                <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-brand-gold/5 rounded-full blur-2xl"></div>
+
+                <h3 class="font-serif text-2xl md:text-3xl text-brand-dark mb-2">Condição Especial</h3>
+                <p class="text-gray-500 font-light mb-6 text-sm">Botox Day • Edição Limitada</p>
+
+                <div class="space-y-2 mb-8">
+                    <p class="text-[#666666] line-through text-xs uppercase tracking-[0.2em] font-medium">De valor
+                        normal</p>
+                    <div class="flex items-center justify-center gap-1 font-serif text-brand-gold text-4xl md:text-5xl font-medium"
+                        id="price-container">
+                        <!-- Content injected by JS -->
+                    </div>
+                    <p
+                        class="text-brand-dark font-medium text-xs bg-brand-gold/10 inline-block px-3 py-1 rounded-full mt-2">
+                        Pagamento Facilitado
+                    </p>
+                </div>
+
+                <!-- Scarcity Trigger (Refined: Elegant Alert) -->
+                <div class="border border-brand-gold rounded-lg p-3 mb-8 bg-transparent animate-pulse">
+                    <p
+                        class="text-brand-gold text-xs font-bold uppercase tracking-widest flex items-center justify-center gap-2">
+                        <i class="far fa-clock"></i> Últimos 5 horários
+                    </p>
+                </div>
+
+                <button onclick="redirectToWhatsapp()"
+                    class="w-full btn-gold py-4 rounded-xl font-bold uppercase tracking-widest shadow-xl flex items-center justify-center gap-3 text-sm">
+                    <i class="fab fa-whatsapp text-lg"></i>
+                    Quero Agendar
+                </button>
+
+                <p class="mt-4 text-[10px] text-gray-400">
+                    *Válido somente para agendamentos confirmados hoje.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white py-10 text-center border-t border-gray-100">
+        <p class="font-serif text-brand-dark text-lg mb-2 dynamic-clinic-name">CLÍNICA ESTÉTICA</p>
+        <p class="text-gray-400 text-[10px] font-light tracking-wider uppercase">
+            &copy; 2024 Excelência em Estética.
+        </p>
+    </footer>
+
+    <!-- Floating CTA (Enhanced Shadow) -->
+    <div class="fixed bottom-6 right-6 z-50 floating-whatsapp">
+        <button onclick="redirectToWhatsapp()"
+            class="bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center hover:bg-[#128C7E] transition-colors shadow-[0_4px_14px_0_rgba(37,211,102,0.39)]">
+            <i class="fab fa-whatsapp text-3xl"></i>
+        </button>
+    </div>
+
+    <!-- Logic Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Capture URL Parameters
+            const params = new URLSearchParams(window.location.search);
+
+            // Defaults
+            const defaultName = "Dra. Especialista";
+            const defaultPrice = "Consulte";
+            const defaultDate = "Vagas Limitadas";
+
+            // Get Values
+            const name = params.get('nome') || defaultName;
+            let price = params.get('preco') || defaultPrice;
+            const date = params.get('data') || defaultDate;
+
+            // 2. Formatting Logic
+
+            // Handle Price Display Logic
+            const priceContainer = document.getElementById('price-container');
+
+            // Clean price string for numeric check (remove 'R$', spaces, dots/commas just for checking)
+            // But simple isNaN check works if user passes just "990". If they pass "R$990" it is NaN.
+            // Let's rely on simple heuristic: If it looks like a number, add R$.
+
+            function isNumeric(str) {
+                if (typeof str != "string") return false;
+                return !isNaN(str) && !isNaN(parseFloat(str));
+            }
+
+            if (isNumeric(price)) {
+                // If it is a clean number like "900" or "990.50"
+                priceContainer.innerHTML = `
+                    <span class="text-xl mt-1 font-sans self-start text-gray-400">R$</span>
+                    <span class="tracking-tighter">${price}</span>
+                 `;
+            } else {
+                // If text like "Consulte" or "R$ 900" (already formatted)
+                priceContainer.innerHTML = `<span class="tracking-tighter text-3xl md:text-4xl">${price}</span>`;
+            }
+
+            // 3. Update Content
+            document.querySelectorAll('.dynamic-name, .dynamic-clinic-name').forEach(el => el.textContent = name);
+            document.querySelectorAll('.dynamic-date').forEach(el => el.textContent = date);
+            document.title = `Botox Day com ${name}`;
+
+            // 4. Global WhatsApp Redirect
+            window.redirectToWhatsapp = function () {
+                const phone = params.get('tel') || '5511999999999';
+
+                const message = `Olá ${name}, vi o site do Botox Day por ${isNumeric(price) ? 'R$ ' + price : price} e quero agendar.`;
+                const encodedMessage = encodeURIComponent(message);
+
+                window.open(`https://wa.me/${phone}?text=${encodedMessage}`, '_blank');
+            };
+        });
+    </script>
+</body>
+
+</html>
